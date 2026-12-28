@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://grandvirouter.github.io/optimizerduck-windows-optimizer-service-host/sitemap.xml
